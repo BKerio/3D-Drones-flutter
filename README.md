@@ -2,7 +2,6 @@
 
 Fly a farm drone from your phone: pick a drone, run the pre-flight check, take off, and let the auto-pilot explore the farm, scan the crops, treat pest hotspots and land. A report at the end lists what it found.
 
-> This folder used to hold the M-PESA "My Finance" app. A full copy of it is in `..\mmoney_mpesa_backup_2026-11-29`.
 
 ## Kenyan farms
 
