@@ -24,7 +24,7 @@ The findings are local: fall armyworm, maize lethal necrosis, stalk borer, wheat
 4. **Flight.** Seven mission phases: Takeoff, Farm exploration, Crop scanning, Spot spraying, Water check, Returning home, Landing.
    - **Follow / Camera / Map / Spray** views. Drag to orbit, pinch or use +/- to zoom.
    - **Spray** shows a side-on view of the mist and a spray panel: tank, flow, swath, area sprayed, a *Pests / Fungi* mix switch and *Start / Stop spraying*. Nozzles only run below 12 m. Passing over a matching hotspot treats it.
-   - **⚡ 1x** speeds the simulation up to 2x or 4x.
+   - **1x** speeds the simulation up to 2x or 4x.
    - **Fly myself** pauses the auto-pilot and shows two sticks (left: climb and turn, right: move). **Auto-pilot** hands control back.
    - **Land now** flies back to the helipad, lines up over the H and descends slowly (about 1.3 m/s, then a gentle flare under 2 m). A landing camera, a pulsing target ring, pad lights and a guide card (altitude, sink rate, distance from the H) follow it down. **X** asks before ending the flight the same way.
 5. **Flight report.** Trail map, stats and every finding (pests, unhealthy crops, dry patches).
