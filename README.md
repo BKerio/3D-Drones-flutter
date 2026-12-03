@@ -48,7 +48,7 @@ Tests cover the mission timeline, autopilot, manual flight, landing, the rendere
 flutter test
 ```
 
-### QA screenshots (web only)
+### QA screenshots
 
 Build with the demo hook to open any screen at a given moment:
 
