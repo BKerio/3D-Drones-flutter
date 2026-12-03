@@ -55,7 +55,7 @@ const droneCatalog = <DroneSpec>[
     tankLitres: 2,
     flowLpm: 0.8,
     sprayWidth: 2.5,
-  ),uu
+  ),
   DroneSpec(
     kind: DroneKind.kestrel,
     name: 'Kestrel H6',
