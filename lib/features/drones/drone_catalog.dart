@@ -52,7 +52,7 @@ const droneCatalog = <DroneSpec>[
     rotors: 4,
     accent: Color(0xFF5DBB8C),
     accentSoft: Color(0xFFE2F2E8),
-    tankLitres: 2,
+    tankLitres: 25,
     flowLpm: 0.8,
     sprayWidth: 2.5,
   ),
