@@ -1,6 +1,6 @@
 # Farmly
 
-Fly a farm drone from your phone: pick a drone, run the pre-flight check, take off, and let the auto-pilot explore the farm, scan the crops, treat pest hotspots and land. A report at the end lists what it found.
+Fly ma farm drone from your phone: pick a drone, run the pre-flight check, take off, and let the auto-pilot explore the farm, scan the crops, treat pest hotspots and land. A report at the end lists what it found.
 
 
 ## Kenyan farms
