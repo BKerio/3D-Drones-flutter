@@ -60,7 +60,7 @@ const droneCatalog = <DroneSpec>[
     kind: DroneKind.kestrel,
     name: 'Kestrel H6',
     role: 'Balanced',
-    description: 'Six rotors and a multispectral eye',
+    description: 'Six rotors and a myyultispectral eye',
     flightMinutes: 38,
     topSpeedKmh: 64,
     cameraMp: 48,
