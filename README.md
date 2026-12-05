@@ -18,7 +18,7 @@ The findings are local: fall armyworm, maize lethal necrosis, stalk borer, wheat
 
 ## Flow
 
-1. **Splash → Home.** Farm overview map, conditions and field health. The theme toggle (top right) switches light and dark.
+1. **Splash Screeb → Home.** Farm overview map, conditions and field health. The theme toggle (top right) switches light and dark.
 2. **Choose your drone.** Sparrow S4, Kestrel H6 or Condor X8, shown in 3D on a turntable.
 3. **Pre-flight check.** Battery, propellers (rotor by rotor, then all together) and GPS lock. *Charge to 100%* tops the battery up.
 4. **Flight.** Seven mission phases: Takeoff, Farm exploration, Crop scanning, Spot spraying, Water check, Returning home, Landing.
