@@ -12,7 +12,7 @@ Pick a county on the home screen. Each farm has its own crops, trees, homestead,
 | Kiambu | Githunguri Farm | Tea, coffee, Napier grass, Hass avocado | Green ridges, red murram, bananas and eucalyptus, zero-grazing cow shed |
 | Uasin Gishu | Moiben Farm | Wheat, maize, barley | Flat Eldoret plateau, cypress and eucalyptus windbreaks, grain silos |
 | Nakuru | Njoro Farm | Wheat, potatoes, pyrethrum, rose greenhouses | Acacia trees, Mau escarpment, a lake shore with flamingos |
-| Trans Nzoia | Kitale Farm | Maize, beans, sunflower | Mt Elgon on the horizon, maize crib |
+| Trans Nzoia county | Kitale Farm | Maize, beans, sunflower | Mt Elgon on the horizon, maize crib |
 
 The findings are local: fall armyworm, maize lethal necrosis, stalk borer, wheat stem and yellow rust, Russian wheat aphid, red spider mite, avocado thrips, Napier stunt and more. Sizes are shown in acres.
 
