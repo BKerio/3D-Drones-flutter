@@ -16,7 +16,7 @@ Pick a county on the home screen. Each farm has its own crops, trees, homestead,
 
 The findings are local: fall armyworm, maize lethal necrosis, stalk borer, wheat stem and yellow rust, Russian wheat aphid, red spider mite, avocado thrips, Napier stunt and more. Sizes are shown in acres.
 
-## Flow
+## Application Flow
 
 1. **Splash Screen → Home.** Farm overview map, conditions and field health. The theme toggle (top right) switches light and dark.
 2. **Choose your drone.** Sparrow S4, Kestrel H6 or Condor X8, shown in 3D on a turntable.
